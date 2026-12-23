@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d18">
+<title>Наш 2027 год ❤️</title>
+<style>
+:root{--gold:#f5d39a;--pink:#ff69b4;--muted:#d8c9d1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,serif;text-align:center;
+background:radial-gradient(ellipse at 50% 0%,#482235 0%,#1b1421 48%,#090a12 100%);overflow-x:hidden}
+.snow{position:fixed;top:-20px;color:#fff;pointer-events:none;z-index:5;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{position:relative;z-index:2;width:min(900px,92%);margin:auto;padding:76px 0 55px}
+.eyebrow{letter-spacing:5px;text-transform:uppercase;color:#e7b9ca;font:12px Arial,sans-serif}
+h1{font-size:clamp(42px,8vw,78px);line-height:1.05;margin:22px 0 8px;color:var(--gold);text-shadow:0 0 28px #f4c47a55}
+.year{font: bold clamp(65px,13vw,112px) Arial,sans-serif;letter-spacing:8px;color:#e9b66d;text-shadow:0 0 35px #d9914b66}
+.heart{font-size:44px;margin:18px 0;animation:pulse 1.7s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.note{margin:25px auto 0;padding:clamp(24px,5vw,42px);max-width:760px;border:1px solid #d8b47c66;border-radius:26px;
+background:#ffffff0c;backdrop-filter:blur(12px);box-shadow:0 18px 65px #0006}
+.note p{font-size:clamp(17px,2.5vw,20px);line-height:1.85;color:#f5e9ed;margin:0 0 17px}
+.gold{color:#ffdaa0}
+.signature{color:#f3bfd9;font-style:italic}
+h2{margin:72px 0 12px;color:var(--gold);font-size:clamp(28px,5vw,42px)}
+.sub{color:var(--muted);font:14px Arial,sans-serif;margin:0 0 28px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center}
+.photo{margin:0;padding:9px;background:#fff;border-radius:5px;box-shadow:0 12px 35px #0008;transform:rotate(var(--tilt));transition:transform .3s,box-shadow .3s}
+.photo:hover{transform:rotate(0) scale(1.025);box-shadow:0 16px 45px #000b;z-index:3}
+.photo img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#211a25}
+.photo figcaption{color:#51444b;font:13px Arial,sans-serif;padding:9px 4px 3px}
+.photo:nth-child(1){--tilt:-2deg}.photo:nth-child(2){--tilt:2deg}
+.photo:nth-child(3){--tilt:1deg}.photo:nth-child(4){--tilt:-2deg}
+.photo:nth-child(5){--tilt:-1deg}.photo:nth-child(6){--tilt:2deg}
+button{margin-top:30px;border:0;border-radius:40px;padding:16px 30px;background:linear-gradient(135deg,#f6d59e,#d69a61);
+color:#291923;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 7px 25px #d69a6140;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 10px 32px #e9b66d66}
+#secret{display:none;margin:26px auto 0;max-width:600px;color:#ffd9eb;font-size:20px;line-height:1.8;animation:fade .8s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{margin-top:65px;color:#bca9b2;font:13px Arial,sans-serif}
+@media(max-width:560px){main{padding-top:55px}.gallery{grid-template-columns:1fr;gap:22px}.photo img{height:auto;max-height:420px;object-fit:contain}.note p{line-height:1.7}}
+
+.music-control{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:9px;
+padding:10px 15px;border:1px solid #f5d39a88;border-radius:30px;background:#211522dd;color:#ffe2ae;
+font:14px Arial,sans-serif;backdrop-filter:blur(10px);box-shadow:0 6px 25px #0008}
+.music-control button{margin:0;padding:9px 13px;font-size:13px;box-shadow:none}
+.music-note{display:inline-block;animation:musicPulse 1.2s infinite}
+@keyframes musicPulse{50%{transform:scale(1.2);text-shadow:0 0 12px #ffb6d9}}
+
+
+/* Маленькие лягушата ползут через страницу */
+.frog-crawler{
+  position:fixed; left:-120px; width:76px; height:auto; z-index:8;
+  pointer-events:none; user-select:none; filter:drop-shadow(0 5px 8px #0005);
+  animation:frogCrawl 26s linear infinite;
+}
+.frog-crawler.f2{width:58px;animation-duration:32s;animation-delay:-11s}
+.frog-crawler.f3{width:68px;animation-duration:29s;animation-delay:-19s}
+.frog-crawler.f4{width:48px;animation-duration:35s;animation-delay:-7s}
+@keyframes frogCrawl{
+  0%{transform:translateX(0) translateY(0) rotate(-5deg)}
+  15%{transform:translateX(20vw) translateY(-5px) rotate(3deg)}
+  30%{transform:translateX(40vw) translateY(1px) rotate(-3deg)}
+  45%{transform:translateX(60vw) translateY(-5px) rotate(4deg)}
+  60%{transform:translateX(80vw) translateY(1px) rotate(-3deg)}
+  100%{transform:translateX(calc(100vw + 150px)) translateY(-2px) rotate(3deg)}
+}
+@media(max-width:560px){
+  .frog-crawler{width:54px}
+  .frog-crawler.f2{width:43px}
+  .frog-crawler.f3{width:49px}
+  .frog-crawler.f4{width:38px}
+}
+
+</style>
+</head>
+<body>
+
+<div class="frog-parade" aria-hidden="true">
+  <img class="frog-crawler" style="top:13vh;animation-delay:-4s" src="images/chibi-frog.png" alt="">
+  <img class="frog-crawler f2" style="top:39vh;animation-delay:-17s" src="images/chibi-frog.png" alt="">
+  <img class="frog-crawler f3" style="top:68vh;animation-delay:-9s" src="images/chibi-frog.png" alt="">
+  <img class="frog-crawler f4" style="top:88vh;animation-delay:-25s" src="images/chibi-frog.png" alt="">
+</div>
+
+
+<audio id="bgMusic" src="audio/jingle-bell-rock.mp3" loop preload="metadata"></audio>
+<div class="music-control">
+  <span class="music-note">♫</span>
+  <span id="musicStatus">Музыка выключена</span>
+  <button id="musicButton" type="button" onclick="toggleMusic()">Включить</button>
+</div>
+
+<main>
+  <div class="eyebrow">Для одного очень дорогого человека</div>
+  <h1>С Новым годом!</h1>
+  <div class="year">2027</div>
+  <div class="heart">❤️</div>
+
+  <section class="note">
+    <p>Знаешь, я хочу, чтобы в новом году у тебя было как можно больше счастливых моментов, улыбок и поводов радоваться.</p>
+    <p>Спасибо тебе за наши разговоры, приколы, воспоминания и за то, что ты есть в моей жизни. С тобой даже самые обычные моменты становятся особенными.</p>
+    <p>И если честно, <span class="gold">я очень хочу провести с тобой весь следующий 2027 год</span> — смеяться, сидеть, творить всякую дичь и собирать новые воспоминания.</p>
+    <p>У нас с тобой всё заебись, и я хочу, чтобы так и продолжалось. Без лишней драмы и ненужных ссор — просто чтобы мы были рядом и дальше поддерживали друг друга.</p>
+    <p>Ты для меня очень дорогой человек. Надеюсь, впереди у нас ещё куча классных моментов.</p>
+    <p class="gold">С Новым 2027 годом, моя хорошая! ❤️</p>
+  </section>
+
+  <h2>Наши моменты 📸</h2>
+  <p class="sub">Немного воспоминаний, которые хочется сохранить.</p>
+  <section class="gallery" aria-label="Наши фотографии">
+    <figure class="photo"><img src="photos/memory-1.webp" alt="Наше совместное воспоминание 1"><figcaption>Маленький кусочек нашей истории ❤️</figcaption></figure>
+    <figure class="photo"><img src="photos/memory-2.webp" alt="Наше совместное воспоминание 2"><figcaption>Моменты, которые греют</figcaption></figure>
+    <figure class="photo"><img src="photos/memory-3.webp" alt="Наше совместное воспоминание 3"><figcaption>И таких моментов будет ещё больше</figcaption></figure>
+    <figure class="photo"><img src="photos/memory-4.webp" alt="Наше совместное воспоминание 4"><figcaption>Просто ещё один любимый кадр</figcaption></figure>
+    <figure class="photo"><img src="photos/memory-5.webp" alt="Наше совместное воспоминание 5"><figcaption>Просто ещё второй любимый кадр</figcaption></figure>
+    <figure class="photo"><img src="photos/memory-6.webp" alt="Наше совместное воспоминание 6"><figcaption>Пусть впереди будет ещё лучше ✨</figcaption></figure>
+  </section>
+
+  <button onclick="showSecret()">Нажми на меня ❤️</button>
+  <div id="secret">И ещё кое-что…<br>Я не знаю, каким будет 2027 год, но точно знаю, что хочу разделить его с тобой. Спасибо, что ты есть. Обнимаю крепко! ❤️</div>
+  <footer>Сделано с теплом специально для тебя · Celestial · 2027</footer>
+</main>
+<script>
+
+const bgMusic = document.getElementById('bgMusic');
+const musicButton = document.getElementById('musicButton');
+const musicStatus = document.getElementById('musicStatus');
+function toggleMusic(){
+  if(bgMusic.paused){
+    bgMusic.play().then(()=>{
+      musicButton.textContent='Выключить';
+      musicStatus.textContent='Jingle Bell Rock играет';
+    }).catch(()=>{
+      musicStatus.textContent='Не удалось запустить музыку';
+    });
+  }else{
+    bgMusic.pause();
+    musicButton.textContent='Включить';
+    musicStatus.textContent='Музыка выключена';
+  }
+}
+
+function showSecret(){
+  document.getElementById('secret').style.display='block';
+  document.querySelector('button').textContent='Ты у меня самая лучшая ❤️';
+}
+for(let i=0;i<65;i++){
+  const s=document.createElement('span');s.className='snow';s.textContent=Math.random()>.5?'❄':'·';
+  s.style.left=Math.random()*100+'vw';s.style.animationDuration=(6+Math.random()*10)+'s';
+  s.style.animationDelay=(-Math.random()*15)+'s';s.style.opacity=.35+Math.random()*.65;
+  s.style.fontSize=(10+Math.random()*16)+'px';document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
